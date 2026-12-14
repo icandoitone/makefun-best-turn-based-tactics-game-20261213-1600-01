@@ -1,0 +1,38 @@
+/* Lantern Grid page shell: graphite harbour night, volt lantern light. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; min-height: 100%; }
+body {
+  background: radial-gradient(1200px 700px at 50% 18%, #1d2b33 0%, #0b1116 58%, #05080b 100%);
+  color: #e8f4f2;
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+#stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); }
+#board {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(120, 220, 205, 0.18);
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+#fallback {
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+  transform: translateX(-50%);
+  margin: 0;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(5, 10, 13, 0.55);
+  color: rgba(220, 245, 240, 0.75);
+  font-size: 13px;
+  white-space: nowrap;
+  pointer-events: none;
+}
